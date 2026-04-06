@@ -52,7 +52,7 @@
 ## 🐍 Contribution Snake (Animated)
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/sohom2004/sohom2004/output/github-contribution-grid-snake.svg" />
+  <img src="https://raw.githubusercontent.com/sohom2004/output/github-contribution-grid-snake.svg" />
 </p>
 
 ---
